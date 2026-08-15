@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chat WebSocket</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- BARRA LATERAL -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-topo">
+
+                <h1>Chat WebSocket</h1>
+
+                <p>
+                    Comunicação em tempo real
+                </p>
+
+            </div>
+
+            <div class="sidebar-status">
+
+                <div class="status-item">
+
+                    <span
+                        class="bolinha-status"
+                        id="bolinha-status">
+                    </span>
+
+                    <span id="status">
+                        Conectando...
+                    </span>
+
+                </div>
+
+                <div class="online-box">
+
+                    <span class="online-numero" id="online-numero">
+                        0
+                    </span>
+
+                    <span>usuários online</span>
+
+                </div>
+
+            </div>
+
+            <div class="sidebar-rodape">
+
+                Projeto de Programação Multiplataforma
+
+            </div>
+
+        </aside>
+
+
+        <!-- ÁREA PRINCIPAL -->
+
+        <section class="chat">
+
+            <header class="chat-header">
+
+                <div>
+
+                    <h2>Chat em tempo real</h2>
+
+                    <p>
+                        Envie mensagens instantaneamente
+                    </p>
+
+                </div>
+
+                <span id="online">
+                    Usuários online: 0
+                </span>
+
+            </header>
+
+
+            <section class="entrada-area">
+
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome para entrar no chat"
+                >
+
+                <button id="entrar">
+                    Entrar
+                </button>
+
+            </section>
+
+
+            <main id="mensagens">
+
+                <div class="mensagem-inicial">
+
+                    <h3>Bem-vindo ao Chat WebSocket</h3>
+
+                    <p>
+                        Digite seu nome acima para começar a conversar.
+                    </p>
+
+                </div>
+
+            </main>
+
+
+            <footer class="envio-area">
+
+                <input
+                    type="text"
+                    id="mensagem"
+                    placeholder="Digite uma mensagem..."
+                    disabled
+                >
+
+                <button id="enviar" disabled>
+                    Enviar
+                </button>
+
+            </footer>
+
+        </section>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
